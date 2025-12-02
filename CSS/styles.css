@@ -1,0 +1,134 @@
+
+    *{
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }    
+    div.container{
+      border: 5px solid #ffffff;
+      width: 100%;
+      margin: 0 auto;
+    }
+    div.container h1{
+      flex: 1;
+    }
+    header{
+      background-color: wheat;
+    
+    }
+    .hero img{
+      width: 40%;
+      margin-top: 1.5%;
+      margin-left: 1.5%;
+      flex: 1;
+
+    }
+     div.left, div.middle, div.right{
+      position:static;
+      border: 1px solid black;
+      width: 26%;
+      margin-left: 0;
+    }
+    
+    aside img{
+      width: 100%;
+    }
+    
+    aside{
+      display: flex;
+      justify-content: space-evenly;
+    }
+    .content.box article{
+      position: absolute;
+      width: 700px;
+      top: 17%;
+      right: 70px;  
+    }
+    .content.box h2{
+      position: absolute;
+      right: 230px;
+      top: 10%;
+    }
+    .content.box p{
+      position: absolute;
+      margin-top: 13%;
+      flex: 1; 
+    }
+    #wrapper nav{
+      background-color: #ffffff;
+      border-bottom: 1px solid black;
+    }
+    #wrapper h3{
+      font-size: x-large;
+      line-height: 8em;
+      margin-left: 45%;
+    }
+    #mainnav{
+      background-color: rgb(16, 25, 74);
+      
+    }
+    body{
+      font-family: "Montserrat", sans-serif;
+    }
+    #mainnav ul{
+      display: flex;
+      flex-direction: row;
+      flex: 5;
+    }
+    #mainnav ul li{
+      flex: 1;
+    }
+    #mainnav ul li a:hover{
+      background-color: #246b85;
+    }
+    div.content-box{
+      display: flex;
+      flex-direction: row;
+    }
+    .content{
+      flex: 3;
+    }
+    di
+    a.active:{
+      background-color: #246b85;
+    }
+    
+    ul{
+      text-align: center;
+    
+    }
+    li{
+      display: inline-block;
+      width: 150px;
+      border: 2px solid white;
+      line-height: 3em;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      font-variant: small-caps;
+    
+    }
+    a{
+      color: aliceblue;
+      text-decoration: none;
+      border: 1px solid #ffffff;
+      display: block;
+    
+    }
+    footer{
+      margin-top: 10%;
+      background-color: #246b85;
+      line-height: 3em;
+      width: 100%;
+
+    }
+    @media screen and (max-width: 600px){
+      .mainnav{
+        flex-direction: column;
+      }
+      .nav.ul{
+        flex-direction: column;
+      }
+      div.content-box{
+        flex-direction: column;
+      }
+    }
+    
